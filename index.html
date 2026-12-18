@@ -162,6 +162,15 @@
     margin-top: 0.4rem;
     text-align: center;
   }
+  .demo { margin: 1.5rem 0 0; }
+  .demo video { width: 100%; max-width: 1000px; display: block; margin: 0 auto; border-radius: 8px; border: 1px solid var(--line); background: #000; }
+  .demo figcaption {
+    color: var(--pine-far);
+    font-family: "VT323", monospace;
+    font-size: 1rem;
+    margin-top: 0.4rem;
+    text-align: center;
+  }
   ul.features { list-style: none; margin-top: 1rem; }
   ul.features li { padding-left: 1.4rem; position: relative; margin-bottom: 0.6rem; }
   ul.features li::before {
@@ -215,28 +224,32 @@
     <div class="app-card">
       <div>
         <h3>Fireside Terminal</h3>
-        <p>A crackling holiday fireplace for your TV, rendered entirely in living ASCII art — like a fireplace channel broadcast from 1986. Every flame is computed in real time by a heat-diffusion fire simulation; thirty-two public-domain Christmas carols are performed on an emulated 8-bit sound chip. The fire never repeats.</p>
+        <p>A crackling holiday fireplace for your TV, tablet or phone, rendered entirely in living ASCII art — like a fireplace channel broadcast from 1986. Every flame is computed in real time by a heat-diffusion fire simulation; thirty-two public-domain Christmas carols are performed on an emulated 8-bit sound chip. The fire never repeats.</p>
         <ul class="features">
           <li>Real-time ASCII fire simulation — no video loops</li>
           <li>32 public-domain carols on an 8-bit chip</li>
           <li>Adjust the flame: oxygen and fuel controls</li>
-          <li>Three terminal color schemes; the optional 80T87 THERMAL EXPANSION adds a CRT filter, Killer Kard crackle and five more</li>
+          <li>Dancing flames: with the sound on, embers burst on every beat and follow the tune</li>
+          <li>Three terminal color schemes; the optional 80T87 THERMAL EXPANSION adds the CRT filter, Killer Kard crackle, dancing flames, stoking the fire and five more color schemes</li>
           <li>No ads, no accounts, no analytics, no tracking</li>
         </ul>
-        <p class="platforms">Amazon Fire TV &middot; Google TV / Android TV &middot; LG webOS &middot; Samsung Tizen &middot; Roku &middot; Apple TV &middot; iPad</p>
+        <p class="platforms">Apple TV &amp; iPad &middot; Google TV / Android TV &middot; Android phones &amp; tablets &middot; Amazon Fire TV &middot; LG webOS &middot; Samsung Tizen &middot; Roku</p>
         <div class="btn-row">
-          <a class="btn" href="https://firesideterminal.online">&gt; firesideterminal.online</a>
-          <a class="btn" href="https://www.amazon.com/dp/B0HGH7CNM4/">&gt; Get it on Amazon</a>
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.colorfulriver.firesideterminal">> Get it on Google Play</a>
-          <a class="btn" href="https://channelstore.roku.com/details/0d1dae8a30cd9b6859c14f6fefa4f738:f11351877ac3e33fd698d66e87ca56ee/fireside-terminal">&gt; Get it on Roku</a>
-          <a class="btn" href="https://apps.apple.com/us/app/fireside-terminal/id6834662748?platform=tv">&gt; Get it on Apple TV</a>
-          <a class="btn" href="https://apps.apple.com/us/app/fireside-terminal/id6834662748">&gt; Get it on iPad</a>
+          <a class="btn" href="https://apps.apple.com/us/app/fireside-terminal/id6834662748" title="Apple TV and iPad">&gt; App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.colorfulriver.firesideterminal" title="Google TV / Android TV, Android phones and tablets">&gt; Google Play</a>
+          <a class="btn" href="https://www.amazon.com/dp/B0HGH7CNM4/" title="Amazon Fire TV">&gt; Amazon</a>
+          <a class="btn" href="https://channelstore.roku.com/details/0d1dae8a30cd9b6859c14f6fefa4f738:f11351877ac3e33fd698d66e87ca56ee/fireside-terminal" title="Roku Channel Store">&gt; Roku</a>
+          <a class="btn" href="https://firesideterminal.online" title="firesideterminal.online, a free demo">&gt; Try it in your browser</a>
         </div>
       </div>
       <div>
         <img src="assets/feature-graphic-1024x500.png" alt="Fireside Terminal — ASCII fireplace art">
       </div>
     </div>
+    <figure class="demo">
+      <video src="assets/dancing-flames.mp4" poster="assets/dancing-flames.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="The fire dancing to Auld Lang Syne: bursts of embers on the beat"></video>
+      <figcaption>DANCING FLAMES &mdash; embers on every beat of the carol (unmute to hear it) &middot; 80T87 THERMAL EXPANSION</figcaption>
+    </figure>
     <div class="shots">
       <figure>
         <img src="assets/fire-default.png" alt="Default orange ASCII fire color scheme">
@@ -260,7 +273,7 @@
   <section id="about">
     <div class="kicker">&gt; ABOUT</div>
     <h2>The valley after dark</h2>
-    <p>Colorful River is an independent software studio — the publisher of Fireside Terminal. We like software that feels handmade: simulations instead of video files, synthesizers instead of recordings, and apps that respect your privacy: no ads, no analytics, no tracking. Our current focus is bringing Fireside Terminal to every TV platform with a store.</p>
+    <p>Colorful River is an independent software studio — the publisher of Fireside Terminal. We like software that feels handmade: simulations instead of video files, synthesizers instead of recordings, and apps that respect your privacy: no ads, no analytics, no tracking. Our current focus is bringing Fireside Terminal to every TV, tablet and phone platform with a store.</p>
     <p style="margin-top:0.75rem">Colorful River Holdings is the legal entity behind the studio and the seller of record for our apps.</p>
   </section>
 
